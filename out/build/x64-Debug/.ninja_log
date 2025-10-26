@@ -1,0 +1,10 @@
+# ninja log v6
+53	873	7831930774724691	CMakeFiles/pathfinder.dir/src/main.cpp.obj	e6b20568a07afa8c
+16	304	7831934116389025	build.ninja	58c7d2752bc31b33
+44	703	7831922545393246	CMakeFiles/pathfinder.dir/src/algorithms.cpp.obj	8b69152cdfb954c7
+34	723	7831922545293203	CMakeFiles/pathfinder.dir/src/grid.cpp.obj	5e0584bae2ecac0f
+723	1173	7831922552139527	pathfinder.exe	5c1e021788d507cd
+72	737	7831935081707294	CMakeFiles/pathfinder.dir/src/grid.cpp.obj	5e0584bae2ecac0f
+82	740	7831935081772807	CMakeFiles/pathfinder.dir/src/main.cpp.obj	e6b20568a07afa8c
+57	916	7831935081509178	CMakeFiles/pathfinder.dir/src/algorithms.cpp.obj	8b69152cdfb954c7
+917	1256	7831935090151827	pathfinder.exe	5c755c19dd90b28d
