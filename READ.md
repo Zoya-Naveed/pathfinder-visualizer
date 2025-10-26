@@ -18,7 +18,4 @@ The project helped me improve:
 - Start and end points can be set manually
 - Step-by-step console animation
 
-## Usage
-1. Clone the repo:
-```bash
-git clone https://github.com/Zoya-Naveed/pathfinder-visualizer.git
+
